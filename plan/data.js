@@ -1,5 +1,5 @@
 window.PLAN_DATA = {
-  "version": "2026.09.26-22",
+  "version": "2026.09.30-full-semester",
   "semester": {
     "title": "Cronograma · segundo semestre 2026",
     "start": "2026-08-03",
@@ -30,7 +30,7 @@ window.PLAN_DATA = {
       "name": "Fundamentos de Bases de Datos",
       "short": "FBD",
       "color": "#ff9a3c",
-      "status": "Foco actual · parcial 29/09 · MER, modelo relacional, álgebra, cálculo y SQL",
+      "status": "Cronograma completo del semestre cargado",
       "source": "Cronograma FBD 2026 proporcionado",
       "scheduleUrl": "https://eva.fing.edu.uy/course/view.php?id=330&section=3#tabs-tree-start",
       "scheduleLabel": "Cronograma oficial",
@@ -40,8 +40,8 @@ window.PLAN_DATA = {
       "name": "Introducción al Procesamiento de Lenguaje Natural",
       "short": "IntroPLN",
       "color": "#ff4fcf",
-      "status": "Foco actual · parcial 28/09 · clases presenciales + libro + P1–P3",
-      "source": "Cronograma IntroPLN 2026 + material presencial",
+      "status": "Cronograma completo del semestre cargado",
+      "source": "Cronograma tentativo PLN 2026 + material presencial",
       "scheduleUrl": "https://eva.fing.edu.uy/mod/page/view.php?id=84886",
       "scheduleLabel": "Cronograma oficial",
       "scheduleOriginal": true
@@ -1754,15 +1754,5 @@ window.PLAN_DATA = {
       "order": 1300,
       "focus": true
     }
-  ],
-  "focus": {
-    "active": true,
-    "label": "Preparación parciales IntroPLN + FBD · 26–29/09/2026",
-    "subjects": [
-      "pln",
-      "fbd"
-    ],
-    "start": "2026-09-26",
-    "end": "2026-09-29"
-  }
+  ]
 };

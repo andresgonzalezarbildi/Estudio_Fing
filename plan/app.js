@@ -28,7 +28,7 @@
     "defense"
   ]);
   const IMPORTANT_TYPES = new Set(["control", "partial", "deadline", "defense", "assignment-published"]);
-  const INFORMATIONAL_TYPES = new Set(["holiday", "no-class", "partial-window", "notice"]);
+  const INFORMATIONAL_TYPES = new Set(["holiday", "no-class", "partial-window", "notice", "rest"]);
   const COMPLETION_DELAY_MS = 5000;
 
   const elements = {
@@ -790,6 +790,8 @@
 
   function isVisibleInCurrentFocus(item) {
     if (!DATA.focus?.active) return true;
+    if (!DATA.focus.subjects.includes(item.subject)) return false;
+    if (DATA.focus.start && (item.eventDate || item.week || "") < DATA.focus.start) return false;
     if (item.manual || item.done || pendingCompletionIds.has(item.id)) return true;
     return Boolean(item.focus);
   }
@@ -846,8 +848,7 @@
     const focusSubjects = new Set(DATA.focus?.subjects || []);
     Object.entries(DATA.subjects)
       .filter(([key]) => !DATA.focus?.active
-        || focusSubjects.has(key)
-        || state.items.some((item) => item.subject === key && item.manual && !item.deleted && !item.done))
+        || focusSubjects.has(key))
       .forEach(([key, subject]) => {
       const subjectItems = state.items.filter((item) => item.subject === key && !item.deleted && isVisibleInCurrentFocus(item));
       const actionable = subjectItems.filter(isActionable);
@@ -1301,7 +1302,7 @@
     elements.taskId.value = item?.id || "";
     elements.taskDialogTitle.textContent = item ? "Editar elemento" : "Agregar elemento";
     elements.taskTitle.value = item?.title || defaults.title || "";
-    elements.taskSubject.value = item?.subject || defaults.subject || "fuaa";
+    elements.taskSubject.value = item?.subject || defaults.subject || "redes";
     elements.taskType.value = item?.type || defaults.type || "course-class";
     elements.taskWeek.value = item?.week || defaults.week || "";
     elements.taskEventDate.value = item?.eventDate || defaults.eventDate || "";

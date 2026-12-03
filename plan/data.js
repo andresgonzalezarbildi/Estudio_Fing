@@ -1,5 +1,5 @@
 window.PLAN_DATA = {
-  "version": "2026.12.03-exam-plan",
+  "version": "2026.12.03-exam-focus",
   "semester": {
     "title": "Cronograma · segundo semestre 2026",
     "start": "2026-08-03",
@@ -145,7 +145,7 @@ window.PLAN_DATA = {
       "important": true,
       "priority": "critical",
       "order": 3120,
-      "focus": true
+      "focus": false
     },
     {
       "id": "redes-20261005-04",
@@ -1041,7 +1041,7 @@ window.PLAN_DATA = {
       "important": true,
       "priority": "critical",
       "order": 3110,
-      "focus": true
+      "focus": false
     },
     {
       "id": "pln-prueba-2",
@@ -1651,7 +1651,7 @@ window.PLAN_DATA = {
       "important": true,
       "priority": "high",
       "order": 1250,
-      "focus": true
+      "focus": false
     },
     {
       "id": "plan-pln-dia-20260926",
@@ -1667,7 +1667,7 @@ window.PLAN_DATA = {
       "important": true,
       "priority": "critical",
       "order": 1240,
-      "focus": true
+      "focus": false
     },
     {
       "id": "plan-fbd-dia-20260927",
@@ -1683,7 +1683,7 @@ window.PLAN_DATA = {
       "important": true,
       "priority": "high",
       "order": 1270,
-      "focus": true
+      "focus": false
     },
     {
       "id": "plan-pln-dia-20260927",
@@ -1699,7 +1699,7 @@ window.PLAN_DATA = {
       "important": true,
       "priority": "critical",
       "order": 1260,
-      "focus": true
+      "focus": false
     },
     {
       "id": "plan-fbd-dia-20260928",
@@ -1715,7 +1715,7 @@ window.PLAN_DATA = {
       "important": true,
       "priority": "critical",
       "order": 1290,
-      "focus": true
+      "focus": false
     },
     {
       "id": "plan-pln-dia-20260928",
@@ -1731,7 +1731,7 @@ window.PLAN_DATA = {
       "important": true,
       "priority": "critical",
       "order": 1280,
-      "focus": true
+      "focus": false
     },
     {
       "id": "plan-pln-dia-20260929",
@@ -1763,7 +1763,7 @@ window.PLAN_DATA = {
       "important": true,
       "priority": "critical",
       "order": 1300,
-      "focus": true
+      "focus": false
     },
     {
       "id": "dec26-redes-3",
@@ -2117,5 +2117,13 @@ window.PLAN_DATA = {
       "order": 10090,
       "focus": true
     }
-  ]
+  ],
+  "focus": {
+    "active": true,
+    "subjects": [
+      "redes",
+      "so"
+    ],
+    "start": "2026-12-03"
+  }
 };
